@@ -49,4 +49,3 @@ Este é um **projeto de estudos**, desenvolvido com o objetivo de praticar e apr
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS)
 
-💻 Interesse em Desenvolvimento Back-end e Banco de Dados
